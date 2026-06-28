@@ -1,0 +1,13 @@
+[project]
+name = "cantor-hack"
+version = "0.1.0"
+description = "Canton Network low-level lab CLI for C8 DevNet"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cryptography>=44.0",
+    "httpx>=0.28",
+]
+
+[project.scripts]
+cantor = "main:main"
